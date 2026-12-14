@@ -38,6 +38,7 @@ const awards: AwardItem[] = [
     description: "Led the engineering team in the national Indonesian Ship Contest (KKI) 2024. Designed and built an autonomous surface vessel capable of real-time obstacle avoidance, waypoint tracking, and remote sensor telemetry.",
     image: kki,
     imageCaption: "On-site vessel hardware wiring, micro-controller assembly, and sensor calibration during KKI 2024.",
+    link: "https://drive.google.com/file/d/1ob7nyaSpuBSm5nej7Bbvg-geLzUEKvq3/view?usp=drive_link",
     highlights: [
       "Coordinated team milestones across mechanical, electrical, and software sub-teams.",
       "Developed Python autonomous control algorithms for real-time sensor processing and path planning.",
