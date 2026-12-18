@@ -30,7 +30,7 @@ const experiences: ExperienceItem[] = [
     description: "Developing enterprise healthcare software. Built an on-premise PACS middleware from scratch, maintained Hospital Information System (SIMRS) modules, and engineered digital document management (E-Doc) services with Jaspersoft & custom PHP PDF generation.",
     link: "#",
     details: [
-      "Designed and developed a complete PACS middleware using Scala 3, Play Framework, and dcm4che for DICOM 3.0 image archiving and modality orchestration.",
+      "Designed and developed an on-premise PACS orchestration hub using Scala 3, Play Framework, and dcm4che—integrating SIMRS, radiology modalities (MWL C-FIND / C-STORE), Orthanc DICOM storage, OHIF Viewer with 3D server-side rendering, Auto-EDOC PDF uploads, and SATUSEHAT DICOM bridging.",
       "Engineered clinical document & report generation in E-Doc using Jaspersoft Studio / JasperReports, and developed an alternative PHP-based PDF engine to solve layout and customization constraints inherent in Jasper for bespoke hospital documents.",
       "Maintained and added features to the core web-based Hospital Information System (SIMRS) using CodeIgniter and MySQL.",
       "Built APIs and HL7 integration layers for medical data synchronization between electronic health records and radiology devices.",

@@ -51,17 +51,18 @@ const projects: ProjectItem[] = [
     categoryTag: "Healthcare & DICOM Middleware",
     statusLabel: "Hospital Deployment",
     isFieldDoc: true,
-    description: "Architected and engineered an on-premise PACS & HIS integration middleware to automate medical imaging pipelines between hospital clinical systems and radiology modalities.",
+    description: "Architected and engineered an on-premise Web-Based PACS serving as the central orchestration hub across 10 integrated hospital systems—connecting SIMRS, radiology modalities, Orthanc DICOM storage, OHIF 2D/MPR/3D visualization, automated EDOC claims reporting, and SATUSEHAT national health bridging.",
     image: pacsFieldTesting,
     imageCaption: "On-site hospital integration testing & DICOM modality connectivity (CT, CR, DX, USG) in radiology department.",
     confidentialNotice: "Application UI screenshots are restricted due to hospital NDA and patient data privacy regulations. Visuals showcase on-site equipment integration, server deployment, and modality verification.",
     highlights: [
-      "Engineered core DICOM protocol services: Modality Worklist (MWL C-FIND), Image Storage (C-STORE), and Connectivity Verification (C-ECHO) using dcm4che.",
-      "Integrated Siemens-standard modalities (CT, CR, DX, USG) and HL7 messaging architecture for automated study synchronization.",
-      "Built high-throughput medical image archiving and electronic report management services using Scala 3 and Play Framework.",
-      "Configured robust on-premise hospital server deployment and multi-vendor communication protocols."
+      "Orchestrated end-to-end radiology workflows between SIMRS, modalities (Fujifilm, Siemens CT/CR/DX/USG), and Orthanc: handling Accession Number orders, Modality Worklist (MWL C-FIND), DICOM acquisition (C-STORE), C-ECHO verification, and bidirectional expertise synchronization.",
+      "Integrated OHIF Web Viewer (embedded iframe & SIMRS launch) with a 3D Server-Side Rendering (SSR) middleware via Nginx to offload 2D/MPR/3D volumetric rendering from clinician workstations, with automatic Orthanc DICOMweb fallback.",
+      "Automated clinical reporting (Auto-EDOC) by pulling Orthanc image previews and DICOM metadata to generate and upload radiology PDFs directly to EDOC for hospital insurance claims workflows.",
+      "Engineered automated SATUSEHAT (Ministry of Health) bridging by forwarding incoming DICOM studies during C-STORE via dcmsend to Dicomrouter for ImagingStudy delivery alongside SIMRS clinical resources.",
+      "Built high-throughput core PACS backend services using Scala 3, Play Framework, and dcm4che, deployed across on-premise hospital Linux and Docker environments."
     ],
-    stack: ["Scala 3", "Play Framework", "React", "dcm4che", "DICOM 3.0", "HL7", "PostgreSQL", "Docker", "Linux"],
+    stack: ["Scala 3", "Play Framework", "React", "Orthanc", "OHIF Viewer", "dcm4che", "DICOM 3.0", "DICOMweb", "HL7", "SATUSEHAT", "PostgreSQL", "Nginx", "Docker", "Linux"],
     instagramPosts: [
       {
         url: "https://www.instagram.com/p/DX_gSy9DECI/",
